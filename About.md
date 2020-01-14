@@ -8,6 +8,6 @@ GPL 3.0
 
 Lemon v1.2 by Zhipeng Jia, 2011
 
-LemonPlus by Dust1404, 2018 ~ 
+LemonPlus by Dust1404, 2018 ~ 2019
 
 LemonLime by iotang, 2019 ~ 
